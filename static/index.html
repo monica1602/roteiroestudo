@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteiro de Estudo - Expert Cursos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Roteiro de Estudo</h1>
+            <p class="subtitle">Prioridade: Tecnologia</p>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <p class="progress-text" id="progressText">0 de 21 cursos concluídos (0%)</p>
+        </header>
+
+        <main>
+            <!-- Fase 1 -->
+            <section class="phase" data-phase="1">
+                <div class="phase-header">
+                    <div class="phase-icon">1</div>
+                    <div>
+                        <h2>Fundamentos de Tecnologia</h2>
+                        <span class="phase-duration">Semanas 1–4</span>
+                    </div>
+                    <span class="phase-progress" id="phase1-progress">0/3</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="informatica-basica">
+                        <label>
+                            <input type="checkbox" id="informatica-basica">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Informática Básica</span>
+                                <span class="course-reason">Base para todos os outros cursos</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="python">
+                        <label>
+                            <input type="checkbox" id="python">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Python</span>
+                                <span class="course-reason">Linguagem versátil: IA, dados e automação</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="sql">
+                        <label>
+                            <input type="checkbox" id="sql">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">SQL</span>
+                                <span class="course-reason">Essencial para trabalhar com dados</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="phase-material">
+                    <strong>Material complementar:</strong> Guia Python na Prática (eBook)
+                </div>
+            </section>
+
+            <!-- Fase 2 -->
+            <section class="phase" data-phase="2">
+                <div class="phase-header">
+                    <div class="phase-icon">2</div>
+                    <div>
+                        <h2>Dados e Inteligência Artificial</h2>
+                        <span class="phase-duration">Semanas 5–9</span>
+                    </div>
+                    <span class="phase-progress" id="phase2-progress">0/3</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="inteligencia-artificial">
+                        <label>
+                            <input type="checkbox" id="inteligencia-artificial">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Inteligência Artificial</span>
+                                <span class="course-reason">Área em alta demanda, complementa Python</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="power-bi">
+                        <label>
+                            <input type="checkbox" id="power-bi">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Power BI</span>
+                                <span class="course-reason">Visualização de dados, muito requisitado</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="excel">
+                        <label>
+                            <input type="checkbox" id="excel">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Excel (Básico ao Avançado)</span>
+                                <span class="course-reason">Ferramenta universal de análise de dados</span>
+                            </div>
+                            <span class="course-tag tag-tool">Ferramenta</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="phase-material">
+                    <strong>Material complementar:</strong> Guia Excel e Power BI nas Empresas, Guia IA nas Empresas, Lista de Exercícios de Excel
+                </div>
+            </section>
+
+            <!-- Fase 3 -->
+            <section class="phase" data-phase="3">
+                <div class="phase-header">
+                    <div class="phase-icon">3</div>
+                    <div>
+                        <h2>Automação e Programação Avançada</h2>
+                        <span class="phase-duration">Semanas 10–13</span>
+                    </div>
+                    <span class="phase-progress" id="phase3-progress">0/3</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="vba">
+                        <label>
+                            <input type="checkbox" id="vba">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">VBA</span>
+                                <span class="course-reason">Automação no Excel, valorizado em empresas</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="google-planilhas">
+                        <label>
+                            <input type="checkbox" id="google-planilhas">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Google Planilhas</span>
+                                <span class="course-reason">Complemento ao Excel, colaboração em nuvem</span>
+                            </div>
+                            <span class="course-tag tag-tool">Ferramenta</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="prompts-chatgpt">
+                        <label>
+                            <input type="checkbox" id="prompts-chatgpt">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">+500 Melhores Prompts para ChatGPT</span>
+                                <span class="course-reason">Otimizar uso de IA no dia a dia</span>
+                            </div>
+                            <span class="course-tag tag-tech">Tech</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fase 4 -->
+            <section class="phase" data-phase="4">
+                <div class="phase-header">
+                    <div class="phase-icon">4</div>
+                    <div>
+                        <h2>Gestão de Projetos e Produtividade</h2>
+                        <span class="phase-duration">Semanas 14–16</span>
+                    </div>
+                    <span class="phase-progress" id="phase4-progress">0/3</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="ms-project">
+                        <label>
+                            <input type="checkbox" id="ms-project">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">MS Project</span>
+                                <span class="course-reason">Gestão de projetos, essencial para liderança tech</span>
+                            </div>
+                            <span class="course-tag tag-tool">Ferramenta</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="powerpoint">
+                        <label>
+                            <input type="checkbox" id="powerpoint">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">PowerPoint</span>
+                                <span class="course-reason">Apresentações profissionais de resultados</span>
+                            </div>
+                            <span class="course-tag tag-tool">Ferramenta</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="word">
+                        <label>
+                            <input type="checkbox" id="word">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Word</span>
+                                <span class="course-reason">Documentação técnica</span>
+                            </div>
+                            <span class="course-tag tag-tool">Ferramenta</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="phase-material">
+                    <strong>Material complementar:</strong> Planilhas, Arquivos, Apresentações e Dashboards (Templates)
+                </div>
+            </section>
+
+            <!-- Fase 5 -->
+            <section class="phase" data-phase="5">
+                <div class="phase-header">
+                    <div class="phase-icon">5</div>
+                    <div>
+                        <h2>Marketing e Soft Skills</h2>
+                        <span class="phase-duration">Semanas 17–19</span>
+                    </div>
+                    <span class="phase-progress" id="phase5-progress">0/3</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="marketing-digital">
+                        <label>
+                            <input type="checkbox" id="marketing-digital">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Marketing Digital</span>
+                                <span class="course-reason">Visão de negócios para profissionais de tech</span>
+                            </div>
+                            <span class="course-tag tag-business">Negócios</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="comunicacao-oratoria">
+                        <label>
+                            <input type="checkbox" id="comunicacao-oratoria">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Comunicação e Oratória</span>
+                                <span class="course-reason">Apresentar ideias com clareza</span>
+                            </div>
+                            <span class="course-tag tag-soft">Soft Skill</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="gestao-lideranca">
+                        <label>
+                            <input type="checkbox" id="gestao-lideranca">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Gestão de Pessoas e Liderança</span>
+                                <span class="course-reason">Crescimento para cargos de gestão</span>
+                            </div>
+                            <span class="course-tag tag-soft">Soft Skill</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="phase-material">
+                    <strong>Material complementar:</strong> Guia Mindset da Promoção (eBook)
+                </div>
+            </section>
+
+            <!-- Fase 6 -->
+            <section class="phase" data-phase="6">
+                <div class="phase-header">
+                    <div class="phase-icon">6</div>
+                    <div>
+                        <h2>Engenharia e Design</h2>
+                        <span class="phase-duration">Semanas 20–24</span>
+                    </div>
+                    <span class="phase-progress" id="phase6-progress">0/6</span>
+                </div>
+                <div class="courses-list">
+                    <div class="course-item" data-course="autocad">
+                        <label>
+                            <input type="checkbox" id="autocad">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">AutoCAD 2D e 3D</span>
+                                <span class="course-reason">Referência em desenho técnico</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="sketchup">
+                        <label>
+                            <input type="checkbox" id="sketchup">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">SketchUp</span>
+                                <span class="course-reason">Modelagem 3D acessível</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="revit">
+                        <label>
+                            <input type="checkbox" id="revit">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Revit</span>
+                                <span class="course-reason">BIM, padrão da indústria</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="archicad">
+                        <label>
+                            <input type="checkbox" id="archicad">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">ArchiCAD</span>
+                                <span class="course-reason">Alternativa ao Revit</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="solidworks">
+                        <label>
+                            <input type="checkbox" id="solidworks">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">SolidWorks</span>
+                                <span class="course-reason">Modelagem mecânica/industrial</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                    <div class="course-item" data-course="eberick">
+                        <label>
+                            <input type="checkbox" id="eberick">
+                            <span class="checkmark"></span>
+                            <div class="course-info">
+                                <span class="course-name">Eberick</span>
+                                <span class="course-reason">Cálculo estrutural</span>
+                            </div>
+                            <span class="course-tag tag-eng">Engenharia</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <button class="btn-reset" id="btnReset">Resetar Progresso</button>
+            <p class="footer-tip">Seu progresso é salvo automaticamente no navegador.</p>
+        </footer>
+    </div>
+
+    <div class="confetti-container" id="confetti"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
